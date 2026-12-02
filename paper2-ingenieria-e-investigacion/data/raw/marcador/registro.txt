@@ -1,0 +1,20 @@
+
+=== 2026-12-01 21:22:33 ===
+[1/18] OK    20261201_142008.mp4            3903 cuadros, marcador en 100.0 %,    5 min
+[2/18] OK    20261201_141829.mp4            4715 cuadros, marcador en 100.0 %,    6 min
+[3/18] OK    20261201_140214.mp4           24742 cuadros, marcador en 100.0 %,   42 min
+[4/18] OK    20261201_142531.mp4           25152 cuadros, marcador en 100.0 %,   39 min
+[5/18] OK    20261201_143303.mp4           24990 cuadros, marcador en 100.0 %,   38 min
+[6/18] OK    20261201_144047.mp4            3945 cuadros, marcador en 100.0 %,    5 min
+[7/18] OK    20261201_144207.mp4            4317 cuadros, marcador en 100.0 %,    5 min
+[8/18] OK    20261201_140933.mp4           26289 cuadros, marcador en 100.0 %,   49 min
+[9/18] OK    20261201_160552.mp4            9870 cuadros, marcador en 100.0 %,   19 min
+[10/18] OK    20261201_160848.mp4           10357 cuadros, marcador en 100.0 %,   18 min
+[11/18] OK    20261201_162601.mp4           10842 cuadros, marcador en 100.0 %,   17 min
+[12/18] OK    20261201_162232.mp4           12036 cuadros, marcador en 100.0 %,   22 min
+[13/18] OK    20261201_155607.mp4           31217 cuadros, marcador en 100.0 %,   58 min
+[14/18] OK    20261201_161151.mp4           35295 cuadros, marcador en 100.0 %,   64 min
+[15/18] OK    20261201_173006.mp4           16523 cuadros, marcador en 100.0 %,   30 min
+[16/18] OK    20261201_173501.mp4           13499 cuadros, marcador en 100.0 %,   20 min
+[17/18] OK    20261201_163813.mp4           31667 cuadros, marcador en 100.0 %,   48 min
+[18/18] OK    20261201_162908.mp4           30807 cuadros, marcador en 100.0 %,   52 min

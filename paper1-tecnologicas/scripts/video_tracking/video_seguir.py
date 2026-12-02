@@ -19,6 +19,8 @@ import sys
 import cv2
 import numpy as np
 
+LADO_TIPICO_PX = 82.0
+
 
 def _cuadros_ffmpeg(video):
     """Decodifica con ffmpeg (aplica la rotación del celular). Entrega (t, cuadro BGR)."""
@@ -249,7 +251,9 @@ def seguir(video, out=None, motor="auto", progreso=None):
     lados = []
     est = None
     for i, (ti, fr) in enumerate(cuadros(video, motor)):
-        lado_ref = float(np.median(lados[-30:])) if len(lados) >= 5 else None
+        # antes de tener 5 detecciones se usa el tamaño típico del marcador con este encuadre (78–86 px en
+        # todas las sesiones): evita engancharse al contorno de la tapa azul en el primer cuadro (S5, video 3)
+        lado_ref = float(np.median(lados[-30:])) if len(lados) >= 5 else LADO_TIPICO_PX
         r = encontrar(fr, prev, lado_ref=lado_ref)
         if r is None and prev is not None:
             # se perdió (movimiento rápido o salió de la ventana): buscar de nuevo en todo el cuadro

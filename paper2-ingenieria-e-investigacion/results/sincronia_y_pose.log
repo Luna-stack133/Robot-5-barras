@@ -1,0 +1,163 @@
+
+S6 20261201_140214 bloque 1: 24742 cuadros, marcador 100.0%, cuadro 20 mm 0.28 mm, pose reposos (80 en 2 puntos), escala 1.0480: RMS 0.49 max 1.05 mm, giro 541.27 deg
+   14-03-39_Pick_and_place_10_ciclos_ff                    DOE   r_vel 0.67  r_gz 0.9980  d 1.37
+   14-03-52_Ir_a_0_180_mm_ff                               otro  r_vel 0.68  r_gz 0.9977  d 93.14
+   14-05-26_Pick_and_place_10_ciclos_conIMU                DOE   r_vel 0.67  r_gz 0.9980  d 106.79
+   14-05-44_Ir_a_0_180_mm_conIMU                           otro  r_vel 0.69  r_gz 0.9973  d 205.11
+   14-07-18_Pick_and_place_10_ciclos                       DOE   r_vel 0.67  r_gz 0.9983  d 221.08
+   14-07-31_Ir_a_0_180_mm                                  otro  r_vel 0.68  r_gz 0.9974  d 312.05
+   14-09-02_Pick_and_place_10_ciclos_ffIMU                 DOE   r_vel 0.64  r_gz 0.9981  d 323.66
+
+S6 20261201_140933 bloque 2: 26289 cuadros, marcador 100.0%, cuadro 20 mm 0.28 mm, pose reposos (80 en 2 puntos), escala 1.0487: RMS 0.46 max 0.85 mm, giro 541.29 deg
+   14-10-59_Pick_and_place_10_ciclos                       DOE   r_vel 0.67  r_gz 0.9984  d 2.60
+   14-11-13_Ir_a_0_180_mm                                  otro  r_vel 0.69  r_gz 0.9979  d 94.86
+   14-12-47_Pick_and_place_10_ciclos_ffIMU                 DOE   r_vel 0.64  r_gz 0.9980  d 109.58
+   14-13-03_Ir_a_0_180_mm_ffIMU                            otro  r_vel 0.66  r_gz 0.9968  d 204.92
+   14-14-45_Pick_and_place_10_ciclos_conIMU                DOE   r_vel 0.67  r_gz 0.9981  d 227.37
+   14-15-05_Ir_a_0_180_mm_conIMU                           otro  r_vel 0.69  r_gz 0.9968  d 326.84
+   14-16-43_Pick_and_place_10_ciclos_ff                    DOE   r_vel 0.67  r_gz 0.9984  d 346.35
+
+S6 20261201_141829 bloque 3: 4715 cuadros, marcador 100.0%, cuadro 20 mm 0.06 mm, pose giro por tramos rectos (12 muestras), traslacion por 8 reposos en (25,240): RMS 0.36 max 0.57 mm, giro -175.41 deg
+   14-18-39_Figura_Cuadrado_conIMU                         DOE   r_vel 0.73  r_gz 0.9969  d 1.43
+   14-18-59_Figura_Cuadrado_ffIMU                          DOE   r_vel 0.64  r_gz 0.9969  d 21.40
+   14-19-22_Figura_Cuadrado                                DOE   r_vel 0.73  r_gz 0.9978  d 45.03
+   14-19-39_Figura_Cuadrado_ff                             DOE   r_vel 0.63  r_gz 0.9968  d 62.09
+
+S6 20261201_142008 bloque 4: 3903 cuadros, marcador 100.0%, cuadro 20 mm 0.07 mm, pose giro por tramos rectos (20 muestras), traslacion por 8 reposos en (25,240): RMS 0.31 max 0.51 mm, giro -179.67 deg
+   14-20-18_Figura_Cuadrado_ffIMU                          DOE   r_vel 0.63  r_gz 0.9961  d 1.79
+   14-20-34_Figura_Cuadrado_ff                             DOE   r_vel 0.62  r_gz 0.9969  d 17.08
+   14-20-58_Figura_Cuadrado_conIMU                         DOE   r_vel 0.71  r_gz 0.9969  d 41.53
+   14-21-10_Figura_Cuadrado                                DOE   r_vel 0.73  r_gz 0.9974  d 53.60
+
+S6 20261201_142531 bloque 5: 25152 cuadros, marcador 100.0%, cuadro 20 mm 0.08 mm, pose reposos (80 en 2 puntos), escala 1.0234: RMS 0.43 max 0.96 mm, giro 180.84 deg
+   14-26-56_Pick_and_place_10_ciclos_ff_c101g              DOE   r_vel 0.67  r_gz 0.9984  d 1.00
+   14-27-10_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.68  r_gz 0.9969  d 93.95
+   14-27-19_Ir_a_0_180_mm_c101g                            otro  r_vel nan  r_gz 0.2698  d 104.48
+   14-28-50_Pick_and_place_10_ciclos_c101g                 DOE   r_vel 0.68  r_gz 0.9986  d 116.35
+   14-29-01_Ir_a_0_180_mm_c101g                            otro  r_vel 0.70  r_gz 0.9979  d 204.61
+   14-30-36_Pick_and_place_10_ciclos_ffIMU_c101g           DOE   r_vel 0.65  r_gz 0.9980  d 220.68
+   14-30-49_Ir_a_0_180_mm_ffIMU_c101g                      otro  r_vel 0.67  r_gz 0.9967  d 312.39
+   14-32-25_Pick_and_place_10_ciclos_conIMU_c101g          DOE   r_vel 0.66  r_gz 0.9981  d 327.90
+
+S6 20261201_143303 bloque 6: 24990 cuadros, marcador 100.0%, cuadro 20 mm 0.09 mm, pose reposos (80 en 2 puntos), escala 1.0242: RMS 0.43 max 1.57 mm, giro 900.84 deg
+   14-34-30_Pick_and_place_10_ciclos_ffIMU_c101g           DOE   r_vel 0.65  r_gz 0.9980  d 2.68
+   14-34-43_Ir_a_0_180_mm_ffIMU_c101g                      otro  r_vel 0.60  r_gz 0.9970  d 94.58
+   14-36-18_Pick_and_place_10_ciclos_conIMU_c101g          DOE   r_vel 0.67  r_gz 0.9980  d 110.35
+   14-36-31_Ir_a_0_180_mm_conIMU_c101g                     otro  r_vel 0.68  r_gz 0.9975  d 202.66
+   14-38-09_Pick_and_place_10_ciclos_c101g                 DOE   r_vel 0.68  r_gz 0.9983  d 223.03
+   14-38-19_Ir_a_0_180_mm_c101g                            otro  r_vel 0.69  r_gz 0.9981  d 310.96
+   14-39-51_Pick_and_place_10_ciclos_ff_c101g              DOE   r_vel 0.67  r_gz 0.9986  d 325.20
+   14-40-04_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.04  r_gz 0.0695  d 411.59
+
+S6 20261201_144047 bloque 7: 3945 cuadros, marcador 100.0%, cuadro 20 mm 0.07 mm, pose giro por tramos rectos (12 muestras), traslacion por 8 reposos en (25,240): RMS 0.27 max 0.43 mm, giro 179.55 deg
+   14-41-03_Figura_Cuadrado_ffIMU_c101g                    DOE   r_vel 0.61  r_gz 0.9946  d 6.91
+   14-41-20_Figura_Cuadrado_conIMU_c101g                   DOE   r_vel 0.71  r_gz 0.9956  d 23.77
+   14-41-33_Figura_Cuadrado_c101g                          DOE   r_vel 0.72  r_gz 0.9957  d 37.47
+   14-41-51_Figura_Cuadrado_ff_c101g                       DOE   r_vel 0.65  r_gz 0.9966  d 55.14
+
+S6 20261201_144207 bloque 8: 4317 cuadros, marcador 100.0%, cuadro 20 mm 0.06 mm, pose giro por tramos rectos (19 muestras), traslacion por 8 reposos en (25,240): RMS 0.30 max 0.48 mm, giro -177.35 deg
+   14-42-23_Figura_Cuadrado_conIMU_c101g                   DOE   r_vel 0.73  r_gz 0.9985  d 7.95
+   14-42-40_Figura_Cuadrado_ffIMU_c101g                    DOE   r_vel 0.63  r_gz 0.9971  d 24.30
+   14-42-58_Figura_Cuadrado_ff_c101g                       DOE   r_vel 0.63  r_gz 0.9973  d 42.80
+   14-43-16_Figura_Cuadrado_c101g                          DOE   r_vel 0.73  r_gz 0.9982  d 60.88
+
+S7 20261201_155607 bloque 9: 31217 cuadros, marcador 100.0%, cuadro 20 mm 0.09 mm, pose reposos (18 en 17 puntos), escala 0.9931: RMS 1.27 max 2.19 mm, giro 181.44 deg
+   15-57-24_Secuencia_de_18_puntos_con_pausa               calib r_vel 0.63  r_gz 0.9961  d 2.09
+   15-57-52_Ir_a_0_180_mm                                  otro  r_vel 0.71  r_gz 0.9966  d 100.05
+   15-59-30_Pick_and_place_10_ciclos_ff_c101g              DOE   r_vel 0.68  r_gz 0.9982  d 118.43
+   15-59-40_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.69  r_gz 0.9970  d 206.94
+   16-01-12_Pick_and_place_10_ciclos_c101g                 DOE   r_vel 0.67  r_gz 0.9983  d 221.07
+   16-01-24_Ir_a_0_180_mm_c101g                            otro  r_vel 0.70  r_gz 0.9975  d 310.64
+   16-03-02_Pick_and_place_10_ciclos_conIMU_c101g          DOE   r_vel 0.67  r_gz 0.9976  d 328.14
+   16-03-14_Ir_a_0_180_mm_conIMU_c101g                     otro  r_vel 0.69  r_gz 0.9965  d 420.81
+   16-04-46_Pick_and_place_10_ciclos_ffIMU_c101g           DOE   r_vel 0.65  r_gz 0.9977  d 433.79
+
+S7 20261201_160552 bloque 10: 9870 cuadros, marcador 100.0%, cuadro 20 mm 0.11 mm, pose reposos (19 en 17 puntos), escala 0.9920: RMS 1.31 max 2.15 mm, giro -178.55 deg
+   16-07-08_Secuencia_de_18_puntos_con_pausa_c101g         calib r_vel 0.62  r_gz 0.9963  d 2.00
+   16-07-35_Ir_a_25_240_mm_c101g                           otro  r_vel 0.75  r_gz 0.9990  d 97.73
+   16-07-43_Figura_Cuadrado_c101g                          DOE   r_vel 0.73  r_gz 0.9987  d 101.80
+   16-07-59_Figura_Cuadrado_ffIMU_c101g                    DOE   r_vel 0.62  r_gz 0.9965  d 117.09
+   16-08-16_Figura_Cuadrado_conIMU_c101g                   DOE   r_vel 0.70  r_gz 0.9974  d 134.48
+   16-08-37_Figura_Cuadrado_ff_c101g                       DOE   r_vel 0.63  r_gz 0.9980  d 155.23
+
+S7 20261201_160848 bloque 11: 10357 cuadros, marcador 100.0%, cuadro 20 mm 0.11 mm, pose reposos (19 en 18 puntos), escala 0.9904: RMS 1.32 max 2.23 mm, giro -178.41 deg
+   16-10-05_Secuencia_de_18_puntos_con_pausa_ff_c101g      calib r_vel 0.62  r_gz 0.9967  d 2.48
+   16-10-34_Ir_a_25_240_mm_conIMU_c101g                    otro  r_vel 0.79  r_gz 0.9976  d 101.64
+   16-10-44_Figura_Cuadrado_conIMU_c101g                   DOE   r_vel 0.71  r_gz 0.9977  d 106.68
+   16-11-03_Figura_Cuadrado_c101g                          DOE   r_vel 0.73  r_gz 0.9983  d 125.84
+   16-11-24_Figura_Cuadrado_ffIMU_c101g                    DOE   r_vel 0.61  r_gz 0.9958  d 146.68
+   16-11-39_Figura_Cuadrado_ff_c101g                       DOE   r_vel 0.64  r_gz 0.9980  d 161.68
+
+S7 20261201_161151 bloque 12: 35295 cuadros, marcador 100.0%, cuadro 20 mm 0.09 mm, pose reposos (19 en 18 puntos), escala 0.9926: RMS 1.35 max 2.10 mm, giro 181.52 deg
+   16-13-07_Secuencia_de_18_puntos_con_pausa_ff_c101g      calib r_vel 0.62  r_gz 0.9960  d 0.74
+   16-14-17_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.66  r_gz 0.9956  d 141.47
+   16-15-55_Pick_and_place_10_ciclos_ffIMU_c101g           DOE   r_vel 0.65  r_gz 0.9974  d 158.64
+   16-16-20_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.69  r_gz 0.9972  d 262.87
+   16-17-43_Pick_and_place_10_ciclos_ff_c101g              DOE   r_vel 0.68  r_gz 0.9981  d 267.74
+   16-17-53_Ir_a_0_180_mm_ff_c101g                         otro  r_vel 0.68  r_gz 0.9969  d 355.90
+   16-19-26_Pick_and_place_10_ciclos_conIMU_c101g          DOE   r_vel 0.67  r_gz 0.9979  d 368.79
+   16-19-51_Ir_a_0_180_mm_conIMU_c101g                     otro  r_vel 0.69  r_gz 0.9959  d 474.19
+   16-21-35_Pick_and_place_10_ciclos_c101g                 DOE   r_vel 0.67  r_gz 0.9981  d 500.01
+
+S7 20261201_162232 bloque 13: 12036 cuadros, marcador 100.0%, cuadro 20 mm 0.10 mm, pose reposos (18 en 17 puntos), escala 0.9939: RMS 1.36 max 2.92 mm, giro -178.64 deg
+   16-23-50_Secuencia_de_18_puntos_con_pausa_c101g         calib r_vel 0.62  r_gz 0.9961  d 1.67
+   16-24-14_Ir_a_25_240_mm_c101g                           otro  r_vel 0.77  r_gz 0.9991  d 97.61
+   16-24-35_Figura_Cuadrado_c101g                          excl  r_vel 0.74  r_gz 0.9983  d 113.70
+   16-24-56_Figura_Cuadrado                                DOE   r_vel 0.73  r_gz 0.9979  d 134.61
+   16-25-11_Figura_Cuadrado_ffIMU                          DOE   r_vel 0.65  r_gz 0.9971  d 149.94
+   16-25-32_Figura_Cuadrado_conIMU                         DOE   r_vel 0.74  r_gz 0.9979  d 170.55
+   16-25-49_Figura_Cuadrado_ff                             DOE   r_vel 0.66  r_gz 0.9968  d 188.25
+
+S7 20261201_162601 bloque 14: 10842 cuadros, marcador 100.0%, cuadro 20 mm 0.10 mm, pose reposos (19 en 18 puntos), escala 0.9919: RMS 1.28 max 1.93 mm, giro 181.46 deg
+   16-27-20_Secuencia_de_18_puntos_con_pausa_ff            calib r_vel 0.62  r_gz 0.9964  d 4.10
+   16-27-52_Ir_a_25_240_mm_conIMU                          otro  r_vel 0.78  r_gz 0.9986  d 106.63
+   16-28-02_Figura_Cuadrado_conIMU                         DOE   r_vel 0.71  r_gz 0.9977  d 111.44
+   16-28-21_Figura_Cuadrado_ff                             DOE   r_vel 0.66  r_gz 0.9981  d 131.26
+   16-28-42_Figura_Cuadrado_ffIMU                          DOE   r_vel 0.64  r_gz 0.9974  d 151.94
+   16-29-00_Figura_Cuadrado                                DOE   r_vel 0.73  r_gz 0.9983  d 169.63
+
+S7 20261201_162908 bloque 15: 30807 cuadros, marcador 100.0%, cuadro 20 mm 0.09 mm, pose reposos (19 en 18 puntos), escala 0.9952: RMS 2.05 max 5.62 mm, giro -178.76 deg
+   16-30-24_Secuencia_de_18_puntos_con_pausa               calib r_vel 0.62  r_gz 0.9934  d 1.01
+   16-30-40_Ir_a_0_180_mm                                  otro  r_vel 0.71  r_gz 0.9975  d 86.73
+   16-32-14_Pick_and_place_10_ciclos                       DOE   r_vel 0.68  r_gz 0.9984  d 101.93
+   16-32-24_Ir_a_0_180_mm                                  otro  r_vel 0.69  r_gz 0.9979  d 189.61
+   16-33-56_Pick_and_place_10_ciclos_ffIMU                 DOE   r_vel 0.64  r_gz 0.9981  d 202.67
+   16-34-10_Ir_a_0_180_mm_ffIMU                            otro  r_vel 0.67  r_gz 0.9971  d 295.93
+   16-35-45_Pick_and_place_10_ciclos_ff                    DOE   r_vel 0.67  r_gz 0.9985  d 312.46
+   16-35-55_Ir_a_0_180_mm_ff                               otro  r_vel 0.68  r_gz 0.9980  d 400.91
+   16-37-38_Pick_and_place_10_ciclos_conIMU                DOE   r_vel 0.67  r_gz 0.9982  d 423.81
+
+S7 20261201_163813 bloque 16: 31667 cuadros, marcador 100.0%, cuadro 20 mm 0.09 mm, pose reposos (19 en 18 puntos), escala 0.9949: RMS 1.35 max 2.23 mm, giro 181.35 deg
+   16-39-34_Secuencia_de_18_puntos_con_pausa_conIMU        calib r_vel 0.61  r_gz 0.9942  d 7.54
+   16-39-50_Ir_a_0_180_mm_conIMU                           otro  r_vel 0.69  r_gz 0.9954  d 92.58
+   16-41-20_Pick_and_place_10_ciclos                       DOE   r_vel 0.68  r_gz 0.9984  d 103.64
+   16-41-38_Ir_a_0_180_mm                                  otro  r_vel 0.69  r_gz 0.9980  d 199.47
+   16-43-15_Pick_and_place_10_ciclos_ffIMU                 DOE   r_vel 0.64  r_gz 0.9981  d 216.78
+   16-43-31_Ir_a_0_180_mm_ffIMU                            otro  r_vel 0.65  r_gz 0.9971  d 312.58
+   16-45-09_Pick_and_place_10_ciclos_ff                    DOE   r_vel 0.67  r_gz 0.9984  d 332.29
+   16-45-19_Ir_a_0_180_mm_ff                               otro  r_vel 0.68  r_gz 0.9978  d 419.99
+   16-46-58_Pick_and_place_10_ciclos_conIMU                DOE   r_vel 0.67  r_gz 0.9980  d 440.26
+
+S8 20261201_173006 bloque 1: 16523 cuadros, marcador 100.0%, cuadro 20 mm 0.10 mm, pose reposos (18 en 17 puntos), escala 0.9966: RMS 1.36 max 2.18 mm, giro 180.98 deg
+   17-31-23_Secuencia_de_18_puntos_con_pausa               calib r_vel 0.66  r_gz 0.9961  d 1.78
+   17-31-54_Ir_a_75_190_mm                                 otro  r_vel 0.77  r_gz 0.9984  d 103.93
+   17-32-35_Figura_Círculo                                 DOE   r_vel 0.74  r_gz 0.9984  d 137.89
+   17-32-53_Figura_Círculo_conIMU                          DOE   r_vel 0.76  r_gz 0.9988  d 156.09
+   17-33-03_Figura_Círculo_conIMU                          DOE   r_vel 0.78  r_gz 0.9985  d 165.75
+   17-33-23_Figura_Círculo                                 DOE   r_vel 0.78  r_gz 0.9989  d 186.38
+   17-33-35_Figura_Círculo                                 DOE   r_vel 0.78  r_gz 0.9988  d 197.55
+   17-33-54_Figura_Círculo_conIMU                          DOE   r_vel 0.78  r_gz 0.9988  d 216.34
+   17-34-13_Figura_Círculo                                 DOE   r_vel 0.77  r_gz 0.9989  d 236.40
+   17-34-33_Figura_Círculo_conIMU                          DOE   r_vel 0.78  r_gz 0.9983  d 255.33
+
+S8 20261201_173501 bloque 2: 13499 cuadros, marcador 100.0%, cuadro 20 mm 0.10 mm, pose reposos (19 en 18 puntos), escala 0.9948: RMS 1.26 max 2.23 mm, giro 181.12 deg
+   17-36-19_Secuencia_de_18_puntos_con_pausa               calib r_vel 0.63  r_gz 0.9843  d 2.64
+   17-36-33_Ir_a_75_190_mm                                 otro  r_vel 0.69  r_gz 0.9975  d 86.77
+   17-36-50_Figura_Círculo                                 DOE   r_vel 0.69  r_gz 0.9985  d 95.37
+   17-37-08_Figura_Círculo_conIMU                          DOE   r_vel 0.69  r_gz 0.9980  d 114.47
+   17-37-20_Figura_Círculo_conIMU                          DOE   r_vel 0.69  r_gz 0.9978  d 125.94
+   17-37-37_Figura_Círculo                                 DOE   r_vel 0.70  r_gz 0.9979  d 142.92
+   17-37-55_Figura_Círculo_conIMU                          DOE   r_vel 0.70  r_gz 0.9980  d 160.84
+   17-38-13_Figura_Círculo                                 DOE   r_vel 0.70  r_gz 0.9983  d 179.05
+   17-38-25_Figura_Círculo                                 DOE   r_vel 0.71  r_gz 0.9984  d 191.03
+   17-38-46_Figura_Círculo_conIMU                          DOE   r_vel 0.69  r_gz 0.9976  d 211.41

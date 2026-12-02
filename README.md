@@ -11,7 +11,7 @@ Autores: Luna Valentina Niebles Gil · Isaías Lazaro Charry · Roiman Cardenas 
 > - Firmware **1.3** (EKF y corrección con IMU, arranca apagada) y app de escritorio **R5B Lab 0.4.1** (PySide6).
 > - Sintonía de los drivers congelada desde el 13 nov; mantenimiento de acoples el 22 nov; calibración cinemática con video: 1.15–1.17 mm RMS.
 > - **Paper 1** (identificación dinámica, TecnoLógicas): campaña S1–S4 terminada, análisis y manuscrito listos.
-> - **Paper 2** (control con realimentación inercial, Ingeniería e Investigación): en preparación. Primera sesión con/sin IMU hecha el 15 nov.
+> - **Paper 2** (control con realimentación inercial, Ingeniería e Investigación): campaña S5–S8 terminada (1 dic), análisis y borrador listos (2 dic).
 > - En diseño: reductor planetario 6:1 impreso para bajar la relación de inercia.
 
 ---
@@ -24,7 +24,7 @@ El repositorio está organizado por secciones. La **plataforma** es común a tod
 |---|---|---|
 | Plataforma | `firmware/`, `gui/`, `imu/`, `simulacion/`, `hardware/`, `docs/` | Firmware de la ESP32-S3, app R5B Lab, etapas de la IMU (caracterización, IMU frente a cinemática, modelo y EKF), simulación, hardware y documentación |
 | Paper 1 — TecnoLógicas | [`paper1-tecnologicas/`](paper1-tecnologicas/) | *Experimental Identification of Configuration-Dependent Dynamics and Actuation Constraints in a Low-Cost Parallel-SCARA Robot*: datos de las sesiones S1–S4, software de adquisición usado (firmware 1.3, app R5B Lab 0.4.1), análisis, figuras y respuestas a las preguntas del docente |
-| Paper 2 — Ingeniería e Investigación | [`paper2-ingenieria-e-investigacion/`](paper2-ingenieria-e-investigacion/) | Control con realimentación inercial (EKF + IMU). En preparación |
+| Paper 2 — Ingeniería e Investigación | [`paper2-ingenieria-e-investigacion/`](paper2-ingenieria-e-investigacion/) | *Active Vibration Suppression in a Parallel-SCARA Robot Using Single-IMU State Estimation and Pulse-Commanded Servomotors*: datos de las sesiones S5–S8 (DOE de 64 corridas y círculos), firmware 1.4.1, análisis con video, figuras y notas |
 
 ## Documentación
 

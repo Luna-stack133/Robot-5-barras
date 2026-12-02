@@ -1,0 +1,13 @@
+
+VIDEO 20261201_101500 marcador 100.0%  cuadro 20 mm RMS 0.08 mm
+pose con 24 reposos: RMS 1.41 mm max 1.73
+10:15:08 Figura: Cuadrado         c=  0 | sinc: r_vel 0.72 (d 1.04 s, reloj 2.34) r_gz 0.996 | error vs video: EKF RMS 2.74 p95 5.35 max 7.66 mm | solo pulsos RMS 6.93 p95 16.39 max 24.64 mm
+10:15:18 Figura: Cuadrado         c=  0 | sinc: r_vel 0.71 (d 11.08 s, reloj 12.40) r_gz 0.998 | error vs video: EKF RMS 3.29 p95 6.63 max 9.17 mm | solo pulsos RMS 6.95 p95 17.00 max 24.07 mm
+10:15:31 Figura: Círculo          c=  0 | sinc: r_vel 0.75 (d 22.19 s, reloj 23.06) r_gz 0.998 | error vs video: EKF RMS 2.73 p95 5.04 max 9.93 mm | solo pulsos RMS 6.29 p95 16.15 max 23.49 mm
+10:15:43 Figura: Círculo          c=  0 | sinc: r_vel 0.77 (d 34.05 s, reloj 35.47) r_gz 0.998 | error vs video: EKF RMS 3.45 p95 7.35 max 15.05 mm | solo pulsos RMS 5.98 p95 16.08 max 24.45 mm
+10:17:17 Pick and place 10 ciclos c=  0 | sinc: r_vel 0.66 (d 54.13 s, reloj 55.56) r_gz 0.998 | error vs video: EKF RMS 2.68 p95 4.39 max 6.17 mm | solo pulsos RMS 3.52 p95 6.97 max 11.74 mm
+
+VIDEO 20261201_102029 marcador 100.0%  cuadro 20 mm RMS 0.09 mm
+pose con 21 reposos: RMS 1.60 mm max 1.78
+10:20:40 Figura: Cuadrado         c=100 | sinc: r_vel 0.70 (d 2.98 s, reloj 4.48) r_gz 0.998 | error vs video: EKF RMS 2.61 p95 5.56 max 8.17 mm | solo pulsos RMS 7.91 p95 17.52 max 27.13 mm
+10:22:18 Pick and place 10 ciclos c=100 | sinc: r_vel 0.66 (d 26.52 s, reloj 27.87) r_gz 0.998 | error vs video: EKF RMS 2.47 p95 4.03 max 7.47 mm | solo pulsos RMS 3.64 p95 7.20 max 12.81 mm

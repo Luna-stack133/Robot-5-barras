@@ -1,0 +1,48 @@
+
+================ Cuadrado n= 32
+cont_rms    FF -3.400 [-3.740, -3.061] p=2.2e-16 | IMU -1.048 [-1.388, -0.709] p=1.6e-06 | IMUxcarga -0.208 p=0.22 | FFxIMU +0.538 p=0.0033 | carga +0.469 p=0.0089 | sesion p=0.0054 | Shapiro p=0.31
+cont_p95    FF -7.090 [-8.212, -5.968] p=3.9e-12 | IMU -2.097 [-3.218, -0.975] p=0.00078 | IMUxcarga -0.419 p=0.45 | FFxIMU +0.581 p=0.3 | carga +1.529 p=0.0097 | sesion p=0.14 | Shapiro p=0.06
+cont_max    FF -8.483 [-9.809, -7.157] p=3.1e-12 | IMU -2.127 [-3.453, -0.801] p=0.003 | IMUxcarga -0.310 p=0.63 | FFxIMU +0.672 p=0.31 | carga +1.746 p=0.012 | sesion p=0.52 | Shapiro p=0.63
+sobrepaso   FF -5.092 [-5.779, -4.405] p=1.4e-13 | IMU -0.237 [-0.924, +0.450] p=0.48 | IMUxcarga -0.416 p=0.22 | FFxIMU -0.758 p=0.032 | carga +0.440 p=0.2 | sesion p=0.64 | Shapiro p=0.00
+ts1         FF x0.33 [x0.30, x0.37] p=3.2e-16 | IMU x0.40 [x0.36, x0.45] p=2.5e-14 | IMUxcarga x0.88 p=0.023 | FFxIMU x1.13 p=0.035 | carga x1.06 p=0.3 | sesion p=0.38 | Shapiro p=0.15
+ts05        FF x0.50 [x0.43, x0.59] p=3e-09 | IMU x0.51 [x0.43, x0.59] p=3.7e-09 | IMUxcarga x0.83 p=0.02 | FFxIMU x1.17 p=0.047 | carga x1.04 p=0.61 | sesion p=0.095 | Shapiro p=0.42
+est_error   FF -0.229 [-0.381, -0.076] p=0.005 | IMU -0.168 [-0.320, -0.015] p=0.033 | IMUxcarga -0.027 p=0.72 | FFxIMU -0.073 p=0.33 | carga +0.035 p=0.64 | sesion p=1.2e-08 | Shapiro p=0.97
+vib24       FF -0.761 [-0.964, -0.557] p=7.6e-08 | IMU -0.033 [-0.236, +0.171] p=0.74 | IMUxcarga -0.118 p=0.24 | FFxIMU +0.342 p=0.002 | carga -0.211 p=0.043 | sesion p=0.71 | Shapiro p=0.06
+-- contrastes emparejados por bloque (8 bloques): media de la diferencia [IC95] p
+cont_rms    C-A -1.587 [-1.854,-1.319] p=2.2e-06 | B-A -3.939 [-4.743,-3.135] p=8e-06 | D-B -0.510 [-0.795,-0.225] p=0.0039 | D-C -2.862 [-3.641,-2.083] p=5.4e-05
+cont_p95    C-A -2.677 [-3.704,-1.651] p=0.00046 | B-A -7.671 [-10.456,-4.886] p=0.00033 | D-B -1.516 [-2.161,-0.870] p=0.00086 | D-C -6.509 [-8.534,-4.484] p=0.00013
+cont_max    C-A -2.799 [-4.197,-1.401] p=0.0021 | B-A -9.155 [-12.451,-5.858] p=0.00031 | D-B -1.455 [-2.524,-0.386] p=0.015 | D-C -7.811 [-10.265,-5.356] p=0.00013
+sobrepaso   C-A +0.521 [-0.944,+1.985] p=0.43 | B-A -4.334 [-4.915,-3.753] p=4.6e-07 | D-B -0.995 [-1.292,-0.698] p=9.7e-05 | D-C -5.850 [-7.220,-4.480] p=2e-05
+ts1         C/A x0.36 [0.30,0.42] p=1.3e-06 | B/A x0.29 [0.27,0.32] p=3.2e-09 | D/B x0.46 [0.36,0.58] p=0.0001 | D/C x0.37 [0.28,0.49] p=7.3e-05
+ts05        C/A x0.43 [0.37,0.51] p=5.8e-06 | B/A x0.43 [0.37,0.50] p=3.1e-06 | D/B x0.59 [0.42,0.84] p=0.0096 | D/C x0.59 [0.42,0.82] p=0.0069
+est_error   C-A -0.094 [-0.295,+0.106] p=0.3 | B-A -0.156 [-0.374,+0.062] p=0.14 | D-B -0.241 [-0.416,-0.066] p=0.014 | D-C -0.302 [-0.580,-0.024] p=0.037
+vib24       C-A -0.375 [-0.751,+0.001] p=0.05 | B-A -1.103 [-1.764,-0.443] p=0.0055 | D-B +0.310 [-0.028,+0.648] p=0.067 | D-C -0.418 [-0.929,+0.093] p=0.094
+-- Holm (efecto principal IMU): ts1 p=2.5e-14 -> sig, cont_rms p=1.6e-06 -> sig, est_error p=0.033 -> ns, sobrepaso p=0.48 -> ns
+-- Holm (efecto principal FF): cont_rms p=2.2e-16 -> sig, ts1 p=3.2e-16 -> sig, sobrepaso p=1.4e-13 -> sig, est_error p=0.005 -> sig
+
+================ Transferencia n= 32
+sobrepaso   FF -2.320 [-2.416, -2.224] p=5.7e-25 | IMU +0.290 [+0.194, +0.386] p=2.2e-06 | IMUxcarga -0.146 p=0.0044 | FFxIMU -0.062 p=0.2 | carga -0.010 p=0.83 | sesion p=0.025 | Shapiro p=0.86
+ts1         FF x0.07 [x0.07, x0.08] p=4.4e-26 | IMU x0.67 [x0.61, x0.73] p=1.1e-08 | IMUxcarga x0.67 p=1.7e-08 | FFxIMU x1.18 p=0.0021 | carga x1.19 p=0.00097 | sesion p=0.25 | Shapiro p=0.00
+ts05        FF x0.28 [x0.24, x0.33] p=1.8e-14 | IMU x1.20 [x1.03, x1.40] p=0.022 | IMUxcarga x0.78 p=0.0027 | FFxIMU x2.13 p=6.6e-10 | carga x1.24 p=0.0094 | sesion p=0.078 | Shapiro p=0.00
+est_error   FF +0.327 [+0.213, +0.440] p=4.5e-06 | IMU -0.025 [-0.139, +0.088] p=0.65 | IMUxcarga +0.088 p=0.12 | FFxIMU -0.004 p=0.94 | carga -0.017 p=0.76 | sesion p=1.9e-10 | Shapiro p=0.17
+RP          FF +0.093 [-0.018, +0.205] p=0.097 | IMU +0.053 [-0.059, +0.165] p=0.34 | IMUxcarga -0.040 p=0.47 | FFxIMU -0.009 p=0.86 | carga -0.008 p=0.88 | sesion p=0.68 | Shapiro p=0.00
+deriva      FF +0.004 [-0.003, +0.011] p=0.28 | IMU +0.001 [-0.006, +0.008] p=0.76 | IMUxcarga +0.001 p=0.75 | FFxIMU -0.003 p=0.45 | carga +0.001 p=0.75 | sesion p=0.54 | Shapiro p=0.23
+vib24       FF -1.583 [-1.623, -1.543] p=7.5e-30 | IMU -0.182 [-0.222, -0.142] p=2.5e-09 | IMUxcarga +0.038 p=0.06 | FFxIMU +0.044 p=0.034 | carga -0.358 p=2.6e-15 | sesion p=0.021 | Shapiro p=0.97
+t_ciclo_05  FF -0.657 [-0.703, -0.611] p=8.4e-20 | IMU -0.341 [-0.387, -0.295] p=1.5e-13 | IMUxcarga -0.057 p=0.018 | FFxIMU +0.403 p=4e-15 | carga +0.054 p=0.023 | sesion p=0.0034 | Shapiro p=0.74
+-- contrastes emparejados por bloque (8 bloques): media de la diferencia [IC95] p
+sobrepaso   C-A +0.352 [+0.273,+0.430] p=1.5e-05 | B-A -2.258 [-2.422,-2.095] p=6.5e-09 | D-B +0.228 [-0.106,+0.563] p=0.15 | D-C -2.382 [-2.667,-2.096] p=2.1e-07
+ts1         C/A x0.57 [0.55,0.58] p=3.1e-10 | B/A x0.06 [0.04,0.10] p=1.4e-06 | D/B x0.78 [0.37,1.65] p=0.46 | D/C x0.09 [0.06,0.12] p=5.7e-07
+ts05        C/A x0.57 [0.54,0.59] p=1.2e-08 | B/A x0.13 [0.09,0.21] p=1.2e-05 | D/B x2.56 [1.53,4.26] p=0.0034 | D/C x0.60 [0.51,0.70] p=0.00013
+est_error   C-A -0.021 [-0.184,+0.142] p=0.77 | B-A +0.331 [+0.043,+0.619] p=0.03 | D-B -0.029 [-0.232,+0.173] p=0.74 | D-C +0.323 [+0.217,+0.429] p=0.00018
+RP          C-A +0.063 [+0.001,+0.124] p=0.048 | B-A +0.103 [-0.122,+0.328] p=0.32 | D-B +0.044 [-0.154,+0.241] p=0.62 | D-C +0.084 [-0.034,+0.202] p=0.14
+deriva      C-A +0.004 [-0.006,+0.014] p=0.41 | B-A +0.006 [-0.004,+0.017] p=0.2 | D-B -0.002 [-0.007,+0.004] p=0.5 | D-C +0.001 [-0.003,+0.006] p=0.56
+vib24       C-A -0.226 [-0.382,-0.069] p=0.011 | B-A -1.626 [-1.778,-1.475] p=3.7e-08 | D-B -0.138 [-0.223,-0.053] p=0.0062 | D-C -1.539 [-1.624,-1.454] p=1e-09
+t_ciclo_05  C-A -0.744 [-0.825,-0.662] p=1.2e-07 | B-A -1.060 [-1.144,-0.977] p=1.2e-08 | D-B +0.063 [-0.027,+0.152] p=0.14 | D-C -0.254 [-0.322,-0.187] p=4.6e-05
+-- Holm (efecto principal IMU): ts1 p=1.1e-08 -> sig, sobrepaso p=2.2e-06 -> sig, RP p=0.34 -> ns, est_error p=0.65 -> ns
+-- Holm (efecto principal FF): ts1 p=4.4e-26 -> sig, sobrepaso p=5.7e-25 -> sig, est_error p=4.5e-06 -> sig, RP p=0.097 -> ns
+
+Sensibilidad cuadrado solo S7 (cont_rms): medias {'A': 6.189, 'B': 1.923, 'C': 4.585, 'D': 1.533} D-B -0.39 p=0.12 C-A -1.604 p=0.005
+
+Circulos (S8):
+200/2000 cont_rms A 6.50 C 4.55  C-A -1.96 [-2.88,-1.03] p=0.0067 (4 bloques; el bloque con la aproximacion ya recortada) | ts1 A 1.10 C 0.46 s
+100/1000 cont_rms A 2.26 C 2.09  C-A -0.17 [-0.54,+0.21] p=0.25 (4 bloques; el bloque con la aproximacion ya recortada) | ts1 A 0.44 C 0.27 s

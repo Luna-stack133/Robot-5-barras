@@ -1,0 +1,4 @@
+sesion,run_folder,alcance,motivo,accion
+S7,2026-12-01_16-24-35_Figura_Cuadrado_c101g,corrida completa,Bloque 13 (A): se escribió 101 g en la app con la pesa ya quitada; la etiqueta de carga no correspondía al robot,Excluida; repetida de inmediato con 0 g (2026-12-01_16-24-56)
+S8,corridas 1 y 9 (primera de cada video),solo el tramo de aproximación,"El 'Ir a' fue a (75, 190) en vez de (75, 240): la primera vuelta incluye la aproximación al círculo",Se recorta la aproximación; la corrida se conserva
+S5,primer intento de la sesión,sesión completa,La BNO055 entregaba ceros (se reinició al encender los servos),Descartado; RST de la ESP32 y se repitió todo. No está en data/raw
